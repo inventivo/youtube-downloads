@@ -1,0 +1,15 @@
+modell,fassung,denkstufe,aufgabe,versuch,eingabe_token,lesen_token_pro_s,schreiben_token_pro_s,ausgabe_token,bemerkung
+Qwen 4 35B-A3B,8 Bit,standard,rechnungen,1,238769,3732,68.8,32768,Ausgabelimit beim Nachdenken voll; keine Antwort
+Qwen 4 35B-A3B,8 Bit,standard,vertrag,1,239940,3525,77.7,23356,7/7 Fallen; 3/3 harmlose Klauseln
+Qwen 4 35B-A3B,8 Bit,standard,app-chat,1,205274,3591,83.5,32768,festgedacht; keine Antwort
+Qwen 4 35B-A3B,8 Bit,niedrig,rechnungen,1,238769,3521,78.2,32768,erneut festgedacht
+Qwen 4 35B-A3B,8 Bit,niedrig,rechnungen,2,238769,,91.6,8395,gewertet; Eingabe aus Zwischenspeicher (Lesewert nicht aussagekräftig); Betrag diese Woche 12.726,89 € richtig
+Qwen 4 35B-A3B,8 Bit,niedrig,rechnungen-folgefrage,2,242004,1810,90.9,1078,Antwort aus Zwischenspeicher
+Qwen 4 35B-A3B,8 Bit,niedrig,app-chat,1,205274,3430,90.1,10234,5/5 Fehler gefunden
+Qwen 3.8 Flash Next,4 Bit,standard,rechnungen,1,238795,1935,49.9,32768,Ausgabelimit beim Nachdenken voll; keine Antwort
+Qwen 3.8 Flash Next,4 Bit,standard,vertrag,1,239966,1547,43.7,27507,7/7 Fallen; 3/3 harmlose Klauseln
+Qwen 3.8 Flash Next,4 Bit,niedrig,rechnungen,1,,,,,von oMLX-Speicherschutz abgebrochen
+Qwen 3.8 Flash Next,4 Bit,niedrig,rechnungen,2,238783,2002,53.4,14526,gewertet; 4 fällige Rechnungen übersehen
+Qwen 3.8 Flash Next,4 Bit,niedrig,rechnungen-folgefrage,2,243300,920,62.3,2860,Antwort aus Zwischenspeicher
+Qwen 3.8 Flash Next,4 Bit,niedrig,app-chat,1,,,,,von oMLX-Speicherschutz abgebrochen (Standardeinstellung)
+Qwen 3.8 Flash Next,4 Bit,niedrig,app-chat,2,205288,1842,53.8,19536,lockerste Speicherschutz-Stufe; 1 Fehler erklärt, dann von sich aus beendet
