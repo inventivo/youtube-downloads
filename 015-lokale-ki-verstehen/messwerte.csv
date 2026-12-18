@@ -1,0 +1,6 @@
+ollama_tag;modell;fassung;download_gib;download_gb;laden_s;belegt_4096_gib;belegt_4096_gb;belegt_32768_gib;belegt_32768_gb;belegt_131072_gib;belegt_131072_gb;lesen_token_s;schreiben_token_s
+qwen3.5:4b-q4_K_M;Qwen 3.5 4B;4 Bit;3,10;3,33;4,46;2,94;3,16;4,03;4,33;7,94;8,53;2922,27;132,35
+qwen3.5:4b-bf16;Qwen 3.5 4B;Original (bf16);8,70;9,34;1,29;8,31;8,92;9,41;10,10;13,32;14,30;1412,61;48,95
+qwen3.5:9b-q4_K_M;Qwen 3.5 9B;4 Bit;6,10;6,55;1,29;4,44;4,77;5,53;5,94;9,45;10,15;1907,59;78,27
+qwen3.8:27b-q4_K_M;Qwen 3.8 27B;4 Bit;16,52;17,74;1,79;14,54;15,61;16,54;17,76;22,89;24,58;647,65;24,80
+qwen4:35b-a3b-q4_K_M;Qwen 4 35B-A3B;4 Bit;34,44;36,98;3,30;20,30;21,80;20,50;22,01;21,08;22,63;1667,91;58,11
