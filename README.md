@@ -6,6 +6,8 @@ und selbst nachmessen kannst. Ein Ordner je Folge.
 | Ordner | Video |
 |---|---|
 | [014-qwen4-gegen-qwen38](014-qwen4-gegen-qwen38/) | [Qwen 4: Turbo oder Hype? Lokal gegen Qwen 3.8 Flash Next auf dem M5 Max](https://youtu.be/5V3aDxqIi1k) |
+| [015-lokale-ki-verstehen](015-lokale-ki-verstehen/) | [Lokale KI entschlüsselt: Was Qwen4-35B-A3B bedeutet und welcher Mac reicht](https://youtu.be/J_dBAA-xbCE) |
+| [016-kolibri-gegen-codex](016-kolibri-gegen-codex/) | [Kolibri lokal gegen codex: Kann ein deutsches KI-Modell auf dem Mac programmieren?](https://youtu.be/FUiaeFrDr3g) |
 
 Alle Werte stammen aus eigenen Einzelläufen auf einem Gerät. Sie zeigen eine Größenordnung, keine allgemeingültige
 Rangliste. Testdaten sind erfunden oder anonymisiert; Rohdaten mit Vertragsinhalten werden nicht veröffentlicht.

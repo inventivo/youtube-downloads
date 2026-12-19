@@ -1,0 +1,7 @@
+Schreibe eine Python-Funktion `slugify_de(text: str) -> str` für deutsche Texte:
+- Umlaute: ä→ae, ö→oe, ü→ue, Ä→ae, Ö→oe, Ü→ue, ß→ss
+- Andere Akzente entfernen (é→e, ç→c), alles klein schreiben
+- Jede Folge von Zeichen, die keine Buchstaben a-z oder Ziffern sind, wird zu genau einem Bindestrich
+- Keine Bindestriche am Anfang oder Ende; leere Eingabe ergibt leeren String
+- Höchstens 60 Zeichen; wird gekürzt, dann an einer Bindestrich-Grenze, ohne Bindestrich am Ende
+Gib nur den Python-Code der Funktion aus, ohne Erklärung, ohne Beispiele.

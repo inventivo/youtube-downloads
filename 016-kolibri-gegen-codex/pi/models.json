@@ -1,0 +1,26 @@
+{
+  "providers": {
+    "omlx-lokal": {
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "$PI_OMLX_API_KEY",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "Kolibri-1-mlx-8bit",
+          "input": ["text"],
+          "reasoning": false,
+          "contextWindow": 65536,
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "Kolibri-1-mlx-4bit",
+          "input": ["text"],
+          "reasoning": false,
+          "contextWindow": 65536,
+          "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+;; macOS-Sandbox (Seatbelt) für Pi mit lokalem Modell aus oMLX.
+;; Pi darf nur im Arbeitsordner schreiben und nur mit 127.0.0.1:8000 (oMLX) sprechen.
+;; Parameter beim Start (alle als absolute Pfade):
+;;   ARBEIT   = der leere Arbeitsordner, in dem Pi arbeitet
+;;   AGENT    = eigener Pi-Ordner nur für die Sandbox (z. B. ~/pi-sandbox-agent), ohne Cloud-Logins
+;;   NODE     = Node-Ordner, in dem bin/node und bin/pi liegen (z. B. ~/.nvm/versions/node/v22.x.y)
+;;   TERMINAL = /dev/null im Print-Modus
+;; Start siehe README.md, Abschnitt „Pi in der Sandbox“.
+(version 1)
+(deny default)
+;; Pfadauflösung, keine Dateiinhalte.
+(allow file-read-metadata)
+(allow file-read*
+    (literal "/")
+    (subpath "/usr") (subpath "/bin") (subpath "/sbin")
+    (subpath "/System") (subpath "/Library")
+    (subpath "/private/etc") (subpath "/private/var/db/timezone")
+    (subpath (param "NODE"))
+    ;; Pi sucht ripgrep (rg) im PATH; über Homebrew installiert liegt es hier.
+    (subpath "/opt/homebrew/Cellar/ripgrep")
+    (subpath "/opt/homebrew/Cellar/pcre2")
+    (literal "/opt/homebrew/bin/rg")
+    (literal (string-append (param "AGENT") "/settings.json"))
+    (literal (string-append (param "AGENT") "/models.json"))
+    (literal (string-append (param "AGENT") "/auth.json"))
+    (subpath (param "ARBEIT")))
+(allow file-read*
+    (require-all (subpath "/dev")
+        (require-not (regex #"^/dev/(tty[^/]*|pty[^/]*|ptmx)$"))))
+;; Schreiben nur im Arbeitsordner.
+(allow file-write* (subpath (param "ARBEIT")))
+;; Auch dort nie in Git-, Editor- oder Agenten-Einstellungen schreiben.
+(deny file-write* (regex #"/\.([Gg][Ii][Tt]|[Ee][Nn][Vv][Rr][Cc]|[Vv][Ss][Cc][Oo][Dd][Ee]|[Cc][Ll][Aa][Uu][Dd][Ee]|[Ii][Dd][Ee][Aa]|[Pp][Ii]|[Mm][Cc][Pp]\.[Jj][Ss][Oo][Nn])(/|$)"))
+;; Pi legt im eigenen Sandbox-Ordner auth.json, trust.json und Sperrdateien an. Dort liegen keine Cloud-Logins.
+(allow file-read* file-write*
+    (literal (string-append (param "AGENT") "/settings.json.lock"))
+    (literal (string-append (param "AGENT") "/auth.json"))
+    (literal (string-append (param "AGENT") "/auth.json.lock"))
+    (literal (string-append (param "AGENT") "/trust.json"))
+    (literal (string-append (param "AGENT") "/trust.json.lock")))
+(allow file-write-data (literal "/dev/null"))
+(allow file-read-data file-write-data file-ioctl
+    (require-all (literal (param "TERMINAL")) (regex #"^/dev/ttys[0-9]+$")))
+(allow process-exec process-fork)
+(allow signal (target same-sandbox))
+(allow sysctl-read)
+;; Netz: nur der lokale oMLX-Server. Kein Internet, kein DNS. oMLX selbst läuft außerhalb und ist nicht eingeschränkt.
+(allow network-outbound (remote tcp "localhost:8000"))

@@ -1,0 +1,5 @@
+{
+  "enableAnalytics": false,
+  "defaultProjectTrust": "never",
+  "defaultTools": ["read", "grep", "find", "ls"]
+}

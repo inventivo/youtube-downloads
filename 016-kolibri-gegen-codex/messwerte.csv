@@ -1,0 +1,9 @@
+runde,teilnehmer,modell,agent,mac,arbeitsspeicher_gb,dauer_s,tests_bestanden,tests_gesamt,note_zweitpruefung,bemerkung
+R1,codex,codex (Cloud),codex,,,15,18,20,1,Fälle 19/20 offen in der Aufgabe
+R1,Pi + Kolibri 8 Bit,Kolibri-1-mlx-8bit,Pi 1.10.0,M5 Max,128,204,19,20,3,Zweitprüfung 16/20
+R1,Pi + Kolibri 4 Bit,Kolibri-1-mlx-4bit,Pi 1.10.0,M1 Max,64,255,19,20,4,Zweitprüfung 17/20
+R1,Hermes + Kolibri 4 Bit,Kolibri-1-mlx-4bit,Hermes,M1 Max,64,311,0,20,5,zwei Imports fehlen; mit Imports 19/20
+R3,codex,codex (Cloud),codex,,,,,,,Prüfskript geliefert und selbst getestet (20/20 und 6/20)
+R3,Pi + Kolibri 8 Bit,Kolibri-1-mlx-8bit,Pi 1.10.0,M5 Max,128,186,,,6,Auftrag verfehlt: nur die Funktion
+TEMPO,Kolibri 8 Bit,Kolibri-1-mlx-8bit,,M5 Max,128,,,,,64 Token/s; rund 76 GB belegt
+TEMPO,Kolibri 4 Bit,Kolibri-1-mlx-4bit,,M1 Max,64,,,,,46 Token/s; Datei 42 GB; Spitze 45 GB
