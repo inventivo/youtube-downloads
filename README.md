@@ -10,6 +10,7 @@ und selbst nachmessen kannst. Ein Ordner je Folge.
 | [016-kolibri-gegen-codex](016-kolibri-gegen-codex/) | [Kolibri lokal gegen codex: Kann ein deutsches KI-Modell auf dem Mac programmieren?](https://youtu.be/FUiaeFrDr3g) |
 | [017-opencode](017-opencode/) | [OpenCode 2 kostenlos einrichten: Qwen 4 lokal und die Einstellung, die du sofort ändern solltest](https://youtu.be/U_DmyVQ7_K0) |
 | [018-mistral-nano-gegen-codex](018-mistral-nano-gegen-codex/) | [Mistral 5 Nano lokal gegen codex & Opus 5.5](https://youtu.be/2l_nuCa31EY) |
+| [019-mistral-nano-gegen-qwen4](019-mistral-nano-gegen-qwen4/) | [Qwen 4 gegen Mistral 5 Nano: 5-mal so schnell, aber auch besser? Lokale KI auf dem Mac](https://youtu.be/tCh0GrAkJlM) |
 
 Alle Werte stammen aus eigenen Einzelläufen auf einem Gerät. Sie zeigen eine Größenordnung, keine allgemeingültige
 Rangliste. Testdaten sind erfunden oder anonymisiert; Rohdaten mit Vertragsinhalten werden nicht veröffentlicht.
