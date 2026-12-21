@@ -27,12 +27,14 @@ den Test mit deinem eigenen Modell nachmachen, lokal oder aus der Cloud.
 
 Mistral 5 Nano lokal probieren (so wie im Video): oMLX installieren, Mistral 5 Nano von Hugging Face laden und mit der
 eingebauten oQ-Quantisierung auf 4 Bit verkleinern. Unter „Erweiterte Einstellungen“ den Haken „MTP-Gewichte
-beibehalten“ setzen, sonst fehlt der Vorausrater und Nano schreibt rund ein Viertel langsamer. Meine Fassung belegt beim
-Arbeiten 53 bis 55 GB Arbeitsspeicher; das Verkleinern selbst braucht laut oMLX rund 93 GB. Mit weniger Speicher nimm
-die fertig verkleinerte Fassung aus Ollama (53 GB).
+beibehalten“ setzen: Mit diesem Vorausrater schrieb Nano in meiner Messung 85,7 statt 68,7 Token pro Sekunde, also rund
+ein Viertel schneller. Meine Fassung belegt beim Arbeiten 53 bis 55 GB Arbeitsspeicher; das Verkleinern selbst braucht
+laut oMLX rund 93 GB. Hat dein Mac dafür zu wenig Speicher, nimm die fertig verkleinerte Fassung aus Ollama (53 GB),
+dann entfällt der Schritt.
 
 **Wichtig:** Prüf jedes Ergebnis selbst nach, bevor du damit arbeitest, vor allem dort, wo Fachwissen drinsteckt. Im
-Test hat Nano bei den Feiertagen in NRW zweimal einen Feiertag mitgezählt, den es dort gar nicht gibt.
+Test hat Nano bei den Feiertagen in NRW in allen drei Läufen falsch gezählt, zweimal mit einem Feiertag, den es dort
+gar nicht gibt.
 
 ## Ergebnisse aus dem Video
 
