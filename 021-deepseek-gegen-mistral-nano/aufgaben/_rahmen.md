@@ -1,0 +1,1 @@
+Liefere genau eine vollständige, sofort lauffähige HTML-Datei (HTML, CSS und JavaScript in derselben Datei) in einem einzigen Codeblock. Schreibe keine Erklärung davor oder danach. Alle sichtbaren Texte auf Deutsch. Externe Dateien nur dort, wo die Aufgabe three.js ausdrücklich erlaubt.
