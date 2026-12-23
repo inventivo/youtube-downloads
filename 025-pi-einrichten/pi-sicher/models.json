@@ -1,0 +1,13 @@
+{
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://host.docker.internal:11434/v1",
+      "api": "openai-completions",
+      "apiKey": "ollama",
+      "models": [
+        { "id": "qwen4:35b-a3b-q4_K_M", "contextWindow": 64000, "reasoning": true },
+        { "id": "qwen3.5:9b", "contextWindow": 64000, "reasoning": true }
+      ]
+    }
+  }
+}
