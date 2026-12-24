@@ -14,6 +14,7 @@ und selbst nachmessen kannst. Ein Ordner je Folge.
 | [020-mistral-nano-gegen-flash](020-mistral-nano-gegen-flash/) | [Mistral 5 Nano gegen Flash: Schlägt die kleine KI auf dem Mac die 4-mal so große Cloud-KI?](https://youtu.be/xsTU6Vz3FII) |
 | [021-deepseek-gegen-mistral-nano](021-deepseek-gegen-mistral-nano/) | [DeepSeek V4.1 Flash lokal auf dem MacBook: Lohnt sich die 393-GB-KI gegen Mistral 5 Nano?](https://youtu.be/JNFblIbUixE) |
 | [025-pi-einrichten](025-pi-einrichten/) | [Pi kostenlos einrichten: Der KI-Agent, der nie fragt (und wie du ihn absicherst)](https://youtu.be/t19GDcWuiUc) |
+| [026-claude-code-lokal](026-claude-code-lokal/) | [Claude Code ohne Abo: So läuft es mit Qwen 4 auf deinem Mac](https://youtu.be/tlOlEf_d0bk) |
 
 Alle Werte stammen aus eigenen Einzelläufen auf einem Gerät. Sie zeigen eine Größenordnung, keine allgemeingültige
 Rangliste. Testdaten sind erfunden oder anonymisiert; Rohdaten mit Vertragsinhalten werden nicht veröffentlicht.
