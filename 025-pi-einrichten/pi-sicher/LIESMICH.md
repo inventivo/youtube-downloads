@@ -11,7 +11,7 @@ Von deinen Dateien sieht Pi nur den Projektordner, aus dem du startest.
 1. Ollama installiert und gestartet, Modell geladen: `ollama pull qwen4:35b-a3b-q4_K_M` (Download rund 36 GB, belegt rund 23 GB Arbeitsspeicher) oder `ollama pull qwen3.5:9b` (Download rund 8 GB, belegt rund 11 GB Arbeitsspeicher)
 2. In den Einstellungen von Ollama die Kontextlänge auf mindestens 64.000 Token gestellt
 3. Docker Desktop installiert und gestartet
-4. Das ganze Paket über „Code“, „Download ZIP“ auf der Startseite https://github.com/inventivo/youtube-downloads geladen und entpackt
+4. Das ganze Paket über „Code“, „Download ZIP“ auf der Startseite https://github.com/ki-transformation/youtube-downloads geladen und entpackt
 5. Den Ordner `pi-sicher` aus `025-pi-einrichten` in deinen Benutzerordner gelegt
 
 ## Zuerst: Stand mit Git speichern
